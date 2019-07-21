@@ -11,5 +11,6 @@ You are welcome to contribute!!
 ![fork repo](https://github.com/shashigharti/federated-learning-on-raspberry-pi/blob/master/images/savetogithub2.png)
 5.To send the pull request, go to the repo and click 'New Pull Request' button.
 ![fork repo](https://github.com/shashigharti/federated-learning-on-raspberry-pi/blob/master/images/pullrequest.png)
+![fork repo](https://github.com/shashigharti/federated-learning-on-raspberry-pi/blob/master/images/pullrequest2.png)
 6.Once we receive the pull request, we will review and merge your code. 
 !! Happy Coding !!
