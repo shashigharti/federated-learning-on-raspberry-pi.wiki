@@ -3,23 +3,23 @@ While doing the Federated learning project on Raspberry Pi’s, one will be pres
 
 ## Installing PyTorch on Raspberry Pi
 ### "Compiling PyTorch on my Raspberry Pi take forever! It has frozen on 37% for a long time now."
-* Cause: Compiling PyTorch on a Raspberry Pi takes a long time. 
-* Fix: As long as no errors are showing in your terminal and the green light is on your Raspberry Pi you will just have to wait.
+* **Cause:** Compiling PyTorch on a Raspberry Pi takes a long time. 
+* **Fix:** As long as no errors are showing in your terminal and the green light is on your Raspberry Pi you will just have to wait.
 
 ### ModuleNotFoundError: No module named 'torch._C'
-* Cause: This exception occurs if you try to run pytorch from the same location as your build location.  The compiled pytorch folder already contains a folder named torch and the interpreter tries to find the packages from that folder.
-* Fix: cd (change directory) to a different location and import torch upon launching Python
+* **Cause:** This exception occurs if you try to run pytorch from the same location as your build location.  The compiled pytorch folder already contains a folder named torch and the interpreter tries to find the packages from that folder.
+* **Fix:** cd (change directory) to a different location and import torch upon launching Python
 
 ### Original error was: libf77blas.so.3: cannot open shared object file, while importing torch in Python
-* Cause:y You probably missed to install some of the dependencies listed in the project tutorial required for Pytorch 
-* Fix: Run the following to install Pytorch’s dependencies:
+* **Cause:** You probably missed to install some of the dependencies listed in the project tutorial required for Pytorch 
+* **Fix:** Run the following to install Pytorch’s dependencies:
 
 `sudo apt install libopenblas-dev libblas-dev m4 cmake cython python3-dev python3-yaml python3-setuptools`
 
 ### Failed to run 'bash tools/build_pytorch_libs.sh --use-cuda --use-nnpack --use mkldnn --use qnnpack caffe2'  while trying to build PyTorch
-* Cause: You probably missed to add the environment variables before the build process.
+* **Cause:** You probably missed to add the environment variables before the build process.
 Note that this needs to be done every time your Raspberry Pi is restarted.
-* Fix: Type in the following to add environment variables:
+* **Fix:** Type in the following to add environment variables:
 
 `export NO_CUDA=1
 export NO_DISTRIBUTED=1
@@ -30,11 +30,11 @@ export NO_QNNPACK=1
 
 ## Installing PySyft on Raspberry Pi or PC
 ### Could not find a version that satisfies the requirement torch>=1.1 pysyft
-* Cause: This exception occurs when you try to install syft via pip.  This is because latest version of PySyft requires PyTorch v1.1 to be installed.
-* Fix 1: Upgrade torch to v1.1.  Type in the following:
+* **Cause:** This exception occurs when you try to install syft via pip.  This is because latest version of PySyft requires PyTorch v1.1 to be installed.
+* **Fix 1:** Upgrade torch to v1.1.  Type in the following:
 
 `pip install –upgrade torch`
-* Fix 2: -	If you are using PyTorch v1.0 and need to stick to it, install an older version of PySyft without dependencies.  If you directly install via pip with dependencies, it would once again lead to the same error.  Hence, type in the following instead:
+* **Fix 2:** If you are using PyTorch v1.0 and need to stick to it, install an older version of PySyft without dependencies.  If you directly install via pip with dependencies, it would once again lead to the same error.  Hence, type in the following instead:
 
 `pip install syft==0.1.13a1 –no-dependencies`
 
@@ -47,21 +47,21 @@ Try importing Pysyft using: import syft.  This should execute successfully witho
 
 ## Running the Federated RNN code in Jupyter notebook
 ### OverflowError: timeout doesn't fit into C timeval
-* Cause: This error occurs due to the very large timeout value given to websocket in pysyft for a windows machine.
-* Fix: This needs to be fixed by editing the websocket_client.py file in `..\Lib\site-packages\syft\workers` of your Python location.
+* **Cause:** This error occurs due to the very large timeout value given to websocket in pysyft for a windows machine.
+* **Fix:** This needs to be fixed by editing the websocket_client.py file in `..\Lib\site-packages\syft\workers` of your Python location.
 Look for TIMEOUT_INTERVAL variable which has `9_999_999`. Remove a 9 and change this to `9_999_99`.
 
 ### The following code snippet in the cell in Jupyter notebook take a long time to process:
 
 `print("Generating list of batches for the workers...")
 list_federated_train_loader = list(federated_train_loader)`
-* Cause: Well, it does take a looong time to process!  
-* Fix: Be patient, grab a cup of coffee, and wait!  It takes around 20mins – 3 hours or more depending on the processing power of machine.
+* **Cause:** Well, it does take a looong time to process!  
+* **Fix:** Be patient, grab a cup of coffee, and wait!  It takes around 20mins – 3 hours or more depending on the processing power of machine.
 
 ## Running server workers in Raspberry Pi
 ### No module named syft, even if its present
-* Cause: This error occurred for me when I tried to run the start_websocket_servers.py script using sudo
-* Fix: The error disappeared when I did not use sudo.
+* **Cause:** This error occurred for me when I tried to run the start_websocket_servers.py script using sudo
+* **Fix:** The error disappeared when I did not use sudo.
 
 
 
