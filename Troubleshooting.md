@@ -21,12 +21,15 @@ While doing the Federated learning project on Raspberry Pi’s, one will be pres
 Note that this needs to be done every time your Raspberry Pi is restarted.
 * **Fix:** Type in the following to add environment variables:
 
-`export NO_CUDA=1
-export NO_DISTRIBUTED=1
-export NO_MKLDNN=1 
-export NO_NNPACK=1
-export NO_QNNPACK=1
-`
+`export NO_CUDA=1`
+
+`export NO_DISTRIBUTED=1`
+
+`export NO_MKLDNN=1`
+
+`export NO_NNPACK=1`
+
+`export NO_QNNPACK=1`
 
 ## Installing PySyft on Raspberry Pi or PC
 ### Could not find a version that satisfies the requirement torch>=1.1 pysyft
@@ -53,8 +56,9 @@ Look for TIMEOUT_INTERVAL variable which has `9_999_999`. Remove a 9 and change 
 
 ### The following code snippet in the cell in Jupyter notebook take a long time to process:
 
-`print("Generating list of batches for the workers...")
-list_federated_train_loader = list(federated_train_loader)`
+`print("Generating list of batches for the workers...")`
+
+`list_federated_train_loader = list(federated_train_loader)`
 * **Cause:** Well, it does take a looong time to process!  
 * **Fix:** Be patient, grab a cup of coffee, and wait!  It takes around 20mins – 3 hours or more depending on the processing power of machine.
 
