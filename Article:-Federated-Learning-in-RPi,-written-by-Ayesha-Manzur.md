@@ -1,4 +1,5 @@
-Article
+# Federated Learning On Raspberry Pi
+
 ## Federated learning
 First proposed by Google, federated learning is described as an alternative to centralized artificial intelligence (AI) training where a shared universal model is trained under the coordination of a central server, from a combination of participating devices. The various devices in this model can add to the model’s training and knowledge and simultaneously keep most of the data in the device. Figure 1 below shows a general outline of how federated learning works.
 The approach to federated learning is described by Google in four straightforward bullet points:
