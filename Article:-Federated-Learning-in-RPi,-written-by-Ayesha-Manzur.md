@@ -8,6 +8,7 @@ The approach to federated learning is described by Google in four straightforwar
 * The models are then aggregated by the server to develop an updated global model.
 
 ![](https://images.app.goo.gl/N3CkZ8Ht2EdoMTG76)
+
 Figure 1: A general representation of how federated learning works. A. An individual’s mobile personalizes the model locally, based on the user’s usage. B. Several user's updates are aggregated (usually by averaging). C. A consensus change to the shared model is constructed and the process is repeated. (Image is taken from Google AI Blog: Federated Learning: Collaborative Machine Learning without Centralized Training Data)
 
 ## Raspberry Pi
