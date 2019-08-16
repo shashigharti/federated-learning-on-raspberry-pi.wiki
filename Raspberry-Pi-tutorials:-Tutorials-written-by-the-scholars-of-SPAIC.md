@@ -1,3 +1,8 @@
+## Federated Learning of a Recurrent Neural Network for text classification, with Raspberry Pis working as remote workers
+**Author:** Muhammad Naufil (@Muhammad Naufil)
+- **Medium article:** Read [here](https://medium.com/@m.naufil1/federated-learning-of-a-recurrent-neural-network-for-text-classification-with-raspberry-pis-6ce184f85a2a)
+
+
 ## Getting started with Raspberry Pi — Install Raspian on your Raspberry Pi using Windows
 **Author:** Helena Barmer (@Helena Barmer)
 - **Medium article:** Read [here](https://medium.com/@sarahhelena.barmer/getting-started-with-raspberry-pi-install-raspian-on-your-raspberry-pi-using-windows-e6df42decf56)
