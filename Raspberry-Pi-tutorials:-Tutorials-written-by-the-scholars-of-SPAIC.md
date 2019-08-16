@@ -1,10 +1,10 @@
 ### Tutorials
-* Connecting Raspberry Pi to the Internet
-* First Steps with your Raspberry Pi
-* Federated Learning of a Recurrent Neural Network for text classification, with Raspberry Pis working as remote workers
-* Getting started with Raspberry Pi — Install Raspian on your Raspberry Pi using Windows
-* Setup guide - What parts are needed for federated learning on Raspberry Pi?
-* Project Equipment Setup
+* **Connecting Raspberry Pi to the Internet** - [Suparna S Nair](https://github.com/suparnasnair)
+* **First Steps with your Raspberry Pi** - [Suparna S Nair](https://github.com/suparnasnair)
+* **Federated Learning of a Recurrent Neural Network for text classification, with Raspberry Pis working as remote workers** - [Muhammad Naufil](https://github.com/mnauf)
+* **Getting started with Raspberry Pi — Install Raspian on your Raspberry Pi using Windows** - [Helena Barmer](https://github.com/helenabarmer)
+* **Setup guide - What parts are needed for federated learning on Raspberry Pi?** - [Elena Kutanov](https://github.com/EVikVik)
+* **Project Equipment Setup** - [Joyce Chidiadi](https://github.com/Joycechidi)
 
 ***
 
