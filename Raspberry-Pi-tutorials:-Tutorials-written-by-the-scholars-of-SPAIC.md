@@ -8,8 +8,8 @@
 ## Setup guide - What parts are needed for federated learning on Raspberry Pi?
 **Author:** Elena Kutanov (@Elena Kutanov)
 - **Medium article**: Read [here](https://medium.com/@elena.kutanov/setup-guide-what-parts-are-needed-for-federated-learning-on-raspberry-pi-7c0c7b06ab3b)
-- **Download PDF:** 
-[Click here to download](https://github.com/shashigharti/federated-learning-on-raspberry-pi/files/3509012/Setup.guide.pdf)
+- **Download PDF:** Click
+[here](https://github.com/shashigharti/federated-learning-on-raspberry-pi/files/3509012/Setup.guide.pdf) to download
 
 ***
 ## Project Equipment Setup
