@@ -1,6 +1,14 @@
+## First Steps with your Raspberry Pi
+**Author:** Suparna S Nair (@Suparna S Nair)
+- **Medium article:** Read [here](https://medium.com/@suparnasnair/first-steps-with-your-raspberry-pi-5917f980a48)
+
+***
+
 ## Federated Learning of a Recurrent Neural Network for text classification, with Raspberry Pis working as remote workers
 **Author:** Muhammad Naufil (@Muhammad Naufil)
 - **Medium article:** Read [here](https://medium.com/@m.naufil1/federated-learning-of-a-recurrent-neural-network-for-text-classification-with-raspberry-pis-6ce184f85a2a)
+
+***
 
 
 ## Getting started with Raspberry Pi — Install Raspian on your Raspberry Pi using Windows
