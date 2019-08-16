@@ -4,4 +4,4 @@
 
 **Learn more about federated learning:** Learn [here](https://github.com/shashigharti/federated-learning-on-raspberry-pi/wiki/Federated-learning:-Articles-written-by-the-scholars-of-SPAIC)
 
-**Got stuck with your setup?:** Solve your problem [here](https://github.com/shashigharti/federated-learning-on-raspberry-pi/wiki/Troubleshooting)
+**Got stuck with your setup?** Solve your problem [here](https://github.com/shashigharti/federated-learning-on-raspberry-pi/wiki/Troubleshooting)
