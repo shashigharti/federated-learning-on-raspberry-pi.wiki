@@ -1,1 +1,0 @@
-Federated Learning on Raspberry Pi Medium article link: https://medium.com/@ayeshamanzur123/federated-learning-on-raspberry-pi-8c470cfe7cd3
