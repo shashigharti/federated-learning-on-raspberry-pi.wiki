@@ -1,13 +1,13 @@
 ## Getting started with Raspberry Pi — Install Raspian on your Raspberry Pi using Windows
 **Author:** Helena Barmer (@Helena Barmer)
-- **Medium article:** Click [here](https://medium.com/@sarahhelena.barmer/getting-started-with-raspberry-pi-install-raspian-on-your-raspberry-pi-using-windows-e6df42decf56)
+- **Medium article:** Read [here](https://medium.com/@sarahhelena.barmer/getting-started-with-raspberry-pi-install-raspian-on-your-raspberry-pi-using-windows-e6df42decf56)
 
 
 ***
 
 ## Setup guide - What parts are needed for federated learning on Raspberry Pi?
 **Author:** Elena Kutanov (@Elena Kutanov)
-- **Medium article**: Click [here](https://medium.com/@elena.kutanov/setup-guide-what-parts-are-needed-for-federated-learning-on-raspberry-pi-7c0c7b06ab3b)
+- **Medium article**: Read [here](https://medium.com/@elena.kutanov/setup-guide-what-parts-are-needed-for-federated-learning-on-raspberry-pi-7c0c7b06ab3b)
 - **Download PDF:** 
 [Click here to download](https://github.com/shashigharti/federated-learning-on-raspberry-pi/files/3509012/Setup.guide.pdf)
 
