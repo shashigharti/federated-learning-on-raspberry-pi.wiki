@@ -1,10 +1,16 @@
 ### Tutorials
-* **Connecting Raspberry Pi to the Internet** - [Suparna S Nair](https://github.com/suparnasnair)
-* **First Steps with your Raspberry Pi** - [Suparna S Nair](https://github.com/suparnasnair)
-* **Federated Learning of a Recurrent Neural Network for text classification, with Raspberry Pis working as remote workers** - [Muhammad Naufil](https://github.com/mnauf)
-* **Getting started with Raspberry Pi — Install Raspian on your Raspberry Pi using Windows** - [Helena Barmer](https://github.com/helenabarmer)
-* **Setup guide - What parts are needed for federated learning on Raspberry Pi?** - [Elena Kutanov](https://github.com/EVikVik)
-* **Project Equipment Setup** - [Joyce Chidiadi](https://github.com/Joycechidi)
+All tutorials written by the team of this project. Authors:
+- [Suparna S Nair](https://github.com/suparnasnair)
+- [Muhammad Naufil](https://github.com/mnauf)
+- [Helena Barmer](https://github.com/helenabarmer)
+- [Elena Kutanov](https://github.com/EVikVik)
+- [Joyce Chidiadi](https://github.com/Joycechidi)
+
+***
+
+## A Step by Step guide to installing PyTorch in Raspberry Pi
+**Author:** Suparna S Nair (@Suparna S Nair)
+- **Medium article:** Read [here ](https://medium.com/@suparnasnair/a-step-by-step-guide-to-installing-pytorch-in-raspberry-pi-a1491bb80531)
 
 ***
 
