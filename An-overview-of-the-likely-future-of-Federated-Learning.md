@@ -1,0 +1,17 @@
+# An overview of the likely future of Federated Learning
+
+The advent of federated learning has resulted in a brand new area in artificial intelligence (AI) research. These days, consumer devices including mobile phones daily produce enormous amounts of data that carry the user’s personal information and preferences such as their most visited websites, their social media app use, and their most-watched video types. These data carrying valuable user information are used to improve and personalize the device to power the device experience based on the individual’s usage. What makes federated learning unique is its ability to mask raw data (hence reserving user’s privacy) while helping train a better model to enhance the service for the user.
+ 
+Federated learning is reshaping how ML models are prepared. Google have recently debuted their first federated learning program that is predicted by Professor Mi Zhang (Professor of Electrical and Computer Engineering and Computer Science) give rise to several applications including next-word prediction, on-device ranking, and content suggestion. Subsequently, ML models can be trained in the absence of computer resources belonging to AI organizations and the user’s privacy will no longer be shared in return for enhanced services.
+
+Federated learning has become an attractive field of research in industrial applications such as health care. It is boosting a medical platform (from Owkin), which assists medical professionals to perform tests and experiment for prediction of disease evolution drug toxicity. Recently, AI researchers from MIT, Harvard University, CSAIL and Tsinghua University’s Academy of Arts and Design devised a technique to analyze electronic medical records using federated learning.
+
+All in all, federated learning and approaches which deliver machine intelligence without interfering with personal data is likely to gain popularity as everyone is increasingly concerned about privacy and more device producers turn to on-device machine learning.
+
+**Resources**
+
+https://venturebeat.com/2019/06/03/how-federated-learning-could-shape-the-future-of-ai-in-a-privacy-obsessed-world/
+
+https://medium.com/syncedreview/federated-learning-the-future-of-distributed-machine-learning-eec95242d897
+
+https://towardsdatascience.com/the-new-dawn-of-ai-federated-learning-8ccd9ed7fc3a
