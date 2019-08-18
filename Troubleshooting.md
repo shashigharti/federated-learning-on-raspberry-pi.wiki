@@ -76,8 +76,10 @@ Look for TIMEOUT_INTERVAL variable which has `9_999_999`. Remove a 9 and change 
 ### Webbsocket connection throws an error while opening or closes abruptly while running
 * First, check if your RPi connections are running properly.
 * **Cause:** This problem will most likely be caused by having different PySyft versions on your devices.
-* **Fix:** Make sure to install latest version. You can just git pull from PySyft repo and restart build and install process (build and install time will be shorter). Note: latest version will only work with PyTorch 1.1.0.
-* This will also fix a couple of bugs on tutorial files, worker conenction status will now be visible in RPis.
+* **Fix:** Make sure to install latest version. You can just git pull from PySyft repo and restart build and install process (build and install time will be shorter).
+* **Fix2:** Restart notebook kernel al clear all outputs. If you changed or updated packages they may not work properly until kernel is restarted.
+* **Note1:** latest version will only work with PyTorch 1.1.0.
+* **Note2:** This will also fix a couple of bugs on tutorial files, worker conenction status will now be visible in RPis.
 
 
  
