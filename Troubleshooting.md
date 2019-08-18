@@ -7,8 +7,10 @@ While doing the Federated learning project on Raspberry Pi’s, one will be pres
 * **Fix:** As long as no errors are showing in your terminal and the green light is on your Raspberry Pi you will just have to wait.
 
 ### ModuleNotFoundError: No module named 'torch._C'
-* **Cause:** This exception occurs if you try to run pytorch from the same location as your build location.  The compiled pytorch folder already contains a folder named torch and the interpreter tries to find the packages from that folder.
-* **Fix:** cd (change directory) to a different location and import torch upon launching Python
+* **Cause 1:** This exception occurs if you try to run pytorch from the same location as your build location.  The compiled pytorch folder already contains a folder named torch and the interpreter tries to find the packages from that folder.
+* **Cause 2:** This exception would also occur if the installed PyTorch library is not compiled with the right version of gcc.
+* **Fix 1:** cd (change directory) to a different location and import torch upon launching Python
+* **Fix 2** Compile PyTorch with the gcc version 8.2 present in Raspbian Buster and then install PyTorch
 
 ### Original error was: libf77blas.so.3: cannot open shared object file, while importing torch in Python
 * **Cause:** You probably missed to install some of the dependencies listed in the project tutorial required for Pytorch 
