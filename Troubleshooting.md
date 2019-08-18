@@ -89,7 +89,7 @@ Look for TIMEOUT_INTERVAL variable which has `9_999_999`. Remove a 9 and change 
 
 ## Train RNN error
 ### TypeError: 'Tensor' object is not callable
-* **Cause:**On step 21 in jupyter notebook 'Federated Recurrent Neural Network'
+* **Cause:** On step 21 in jupyter notebook 'Federated Recurrent Neural Network'
 * **Fix:** ..\syft\frameworks\torch\hook.py at the line 356. Change self.native_param_data(new_data) to self.native_param_data.set_(new_data)
 
 
