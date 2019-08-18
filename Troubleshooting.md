@@ -31,6 +31,12 @@ Note that this needs to be done every time your Raspberry Pi is restarted.
 
 `export NO_QNNPACK=1`
 
+* **Note:** You can also temporarily add this to your .bash_rc file.
+
+### Compiling fails and throws a GCC error
+* **Cause:** You may be using latest Raspbian version (Buster) on a RPi3 or Rpi3+. Raspbian Buster comes with GCC8.x and Stretch with GCC6.x, GCC8.x will fail to build PyTorch for RPi3+ or older.
+* **Fix:** Downgrade to Raspbian Stretch. You can find [older Raspbian images here.](https://downloads.raspberrypi.org/raspbian/images/)
+
 ## Installing PySyft on Raspberry Pi or PC
 ### Could not find a version that satisfies the requirement torch>=1.1 pysyft
 * **Cause:** This exception occurs when you try to install syft via pip.  This is because latest version of PySyft requires PyTorch v1.1 to be installed.
