@@ -1,6 +1,8 @@
-# Future Implementations of this Project (By Juan Carlos Kuri Pinto)
+# Future Implementations for this Project (By Juan Carlos Kuri Pinto)
 
-In summary, the current implementation of this project splits the dataset randomly. However, it is much better to follow the philosophy of SPAIC: Each Raspberry Pi is a device connected to the Internet and each user can add their local names to the dataset. In that way, the privacy of such local contributions is preserved and at the same time, the machine learning model is enriched with new names from other parts of the world.
+First, the machine learning part of this project and the results of classifying names need to be improved. Perhaps the window of the RNN through which sequential patterns are shown needs to be bigger.
+
+The current implementation of this project splits the dataset randomly. However, it is much better to follow the philosophy of SPAIC: Each Raspberry Pi is a device connected to the Internet and each user can add their local names to the dataset. In that way, the privacy of such local contributions is preserved and at the same time, the machine learning model is enriched with new names from other parts of the world. Like the Federated Learning process in the following graph:
 
 ![Federated Learning](https://github.com/shashigharti/federated-learning-on-raspberry-pi/blob/master/images/federated-learning.png)
 
