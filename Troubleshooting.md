@@ -87,5 +87,10 @@ Look for TIMEOUT_INTERVAL variable which has `9_999_999`. Remove a 9 and change 
 * **Cause:** This error occurred for me when I tried to run the start_websocket_servers.py script using sudo
 * **Fix:** The error disappeared when I did not use sudo.
 
+## Train RNN error
+### TypeError: 'Tensor' object is not callable
+* **Cause:**On step 21 in jupyter notebook 'Federated Recurrent Neural Network'
+* **Fix:** ..\syft\frameworks\torch\hook.py at the line 356. Change self.native_param_data(new_data) to self.native_param_data.set_(new_data)
+
 
  
