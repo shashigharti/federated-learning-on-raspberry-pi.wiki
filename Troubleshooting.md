@@ -56,6 +56,18 @@ Now you need to separately install the dependencies. Type in:
 
 Try importing Pysyft using: import syft.  This should execute successfully without any further exceptions
 
+***
+
+### ModuleNotFoundError: No module named 'websocket'
+Try:
+- $ pip3 install websocket_client
+- $ pip3 install Flask flask-socketio lz4 msgpack websockets zstd
+- $ python3
+- `>>> import syft`
+- #If no errors syft is successfully installed!
+
+***
+
 ## Running the Federated RNN code in Jupyter notebook
 ### OverflowError: timeout doesn't fit into C timeval
 * **Cause:** This error occurs due to the very large timeout value given to websocket in pysyft for a windows machine.
