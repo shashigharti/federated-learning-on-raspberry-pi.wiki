@@ -75,8 +75,6 @@ I was not able to get the equipment in time for the Showcase Challenge because I
 
 After the JetPack SDK has been flashed to the microSD card, it can be removed from your computer/laptop and inserted into the microSD slot of the Jetson Nano.  At this point, you can connect a keyboard, mouse, and monitor.  Once the Nano is powered on, Ubuntu installation will start automatically (after a few seconds).  You will be prompted to setup basic information such as a username, computer name, password, language, and location.  Then, Ubuntu will be installed.
 
-_At this point, you are ready to try out the [OpenMined tutorials](https://blog.openmined.org/federated-learning-of-a-rnn-on-raspberry-pis/) on the Jetson Nano!_
-
 ## Headless Configuration
 
 However, you will first need to install some additional tools using "headless" configuration.
@@ -100,3 +98,5 @@ Suggested brand of DC barrel jack:
 * Adafruit 4A @ 5V power supply 
 
 "Advanced" option: [One user](https://devtalk.nvidia.com/default/topic/1048640/jetson-nano/power-supply-considerations-for-jetson-nano-developer-kit/) suggested that it's possible to power the Nano using 5V input pins available on the 40-pin header.  Specifically, if you "want an integrated solution for higher-voltage power sources, Auvidea's JN30 carrier board for Nano supports 12-48V DC input".
+
+_At this point, you are ready to replicate the [OpenMined tutorials](https://blog.openmined.org/federated-learning-of-a-rnn-on-raspberry-pis/) on the Jetson Nano!_
