@@ -1,0 +1,1 @@
+**Char RNN Names Classification** by [Nirupama Sing](https://github.com/nirupamait) - Check the slides [here](https://www.slideshare.net/NirupamaSingh8/char-rnn-names-classification)
