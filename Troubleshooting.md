@@ -68,18 +68,22 @@ Look for TIMEOUT_INTERVAL variable which has `9_999_999`. Remove a 9 and change 
 * **Cause:** Well, it does take a looong time to process!  
 * **Fix:** Be patient, grab a cup of coffee, and wait!  It takes around 20mins – 3 hours or more depending on the processing power of machine.
 
-## Running server workers in Raspberry Pi
-### No module named syft, even if its present
-* **Cause:** This error occurred for me when I tried to run the start_websocket_servers.py script using sudo
-* **Fix:** The error disappeared when I did not use sudo.
+### importerror Library not loaded: /usr/local/opt/libomp/lib/libomp.dylib
+* **Cause:** latest package version requires libomp that may not be installed in some devices.
+* **Fix:** just install libomp via Homebrew on macOS or apt-get on Linux.
 
 ### Webbsocket connection throws an error while opening or closes abruptly while running
 * First, check if your RPi connections are running properly.
 * **Cause:** This problem will most likely be caused by having different PySyft versions on your devices.
 * **Fix:** Make sure to install latest version. You can just git pull from PySyft repo and restart build and install process (build and install time will be shorter).
 * **Fix2:** Restart notebook kernel al clear all outputs. If you changed or updated packages they may not work properly until kernel is restarted.
-* **Note1:** latest version will only work with PyTorch 1.1.0.
-* **Note2:** This will also fix a couple of bugs on tutorial files, worker conenction status will now be visible in RPis.
+* **Note 1:** latest version will only work with PyTorch 1.1.0.
+* **Note 2:** This will also fix a couple of bugs on tutorial files, worker conenction status will now be visible in RPis.
+
+## Running server workers in Raspberry Pi
+### No module named syft, even if its present
+* **Cause:** This error occurred for me when I tried to run the start_websocket_servers.py script using sudo
+* **Fix:** The error disappeared when I did not use sudo.
 
 
  
