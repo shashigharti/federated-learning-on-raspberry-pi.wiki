@@ -7,6 +7,7 @@ The current implementation of this project splits the dataset randomly. However,
 ![Federated Learning](https://github.com/shashigharti/federated-learning-on-raspberry-pi/blob/master/images/federated-learning.png)
 Federated Learning - Image taken from https://www.slideshare.net/MindosCheng/federated-learning
 
+If Raspberry Pi is a general computer capable of running Linux, perhaps there is a lightweight version of Docker <https://www.docker.com/> that can be installed in Raspberry Pi. This could simplify a lot the process of installing all the software required in a Raspberry Pi. Because we just create a docker script to download everything inside Raspberry Pi. So, the process will be super simple.
 
 # An overview of the likely future of Federated Learning-Author Ayesha Manzur
 
