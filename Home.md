@@ -5,3 +5,8 @@
 **Learn more about federated learning:** Learn [here](https://github.com/shashigharti/federated-learning-on-raspberry-pi/wiki/Federated-learning:-Articles-written-by-the-scholars-of-SPAIC)
 
 **Got stuck with your setup?** Solve your problem [here](https://github.com/shashigharti/federated-learning-on-raspberry-pi/wiki/Troubleshooting)
+
+**Coding tutorials for inspiration** [here](https://github.com/shashigharti/federated-learning-on-raspberry-pi/wiki/Coding-tutorials:-Tutorials-written-by-the-scholars-of-SPAIC)
+
+**Join OpenMined Slack** [here](http://slack.openmined.org/ )
+
