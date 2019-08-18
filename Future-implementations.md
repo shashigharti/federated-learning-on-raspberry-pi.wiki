@@ -28,3 +28,26 @@ https://venturebeat.com/2019/06/03/how-federated-learning-could-shape-the-future
 https://medium.com/syncedreview/federated-learning-the-future-of-distributed-machine-learning-eec95242d897
 
 https://towardsdatascience.com/the-new-dawn-of-ai-federated-learning-8ccd9ed7fc3a
+
+
+# Future possibilities of the Raspberry Pi- Author Ayesha Manzur
+
+As the Internet of Things (IoT) is well on its way to grow to 25 billion devices in 2020 (according to Gartner and IDC), the world is entering an age where technology will become smaller, more affordable and way more inconspicuous. The Raspberry Pi (RPi) is a strong example of this era.
+Following its launch in the University of Cambridge as a board for DIY projects in 2011, the RPi swiftly gained huge popularity and 12 million units were sold. 
+The RPi’s success has two important implications:
+
+* “It is a harbinger for the prowess of the Internet of Things” as said by Jason Hiner
+
+* It demonstrates that extremely low-cost devices can be adequate for many users and several tasks
+
+It has become well-known as one of the most flexible and affordable computers of our time. Following its eruption, the RPi has been a catalyst for engineers, IT experts, makers, and startups to debut all types of new experiments. The RPi’s modest cost makes it a safety net for small startups which is a huge advantage to aspiring and budding entrepreneurs. It can be used to begin small-scale projects requiring low computational power with just a few clicks. Additionally, the RPi is widely used to prototype new ideas by teams of tech enthusiasts in hackathons. It is used to power robots, drones and weather stations, and in-home automation, building a mini web browser or living room PC, all applications unimaginable by its creator Eben Upton during its launch. Furthermore, some teams have accomplished converting their RPi into a low-cost personal computer with a function highly comparable to a $1000 computer. Due to its low-cost and power consumption combined with relatively powerful computing and multimedia functionality, the RPi is also gaining attention from developing countries where computer equipment is not always readily available and electricity is expensive. Computing at a low-cost for everyone would interest and educate more people into computer science globally which subsequently would bring about in useful innovation and higher access to technological advances in regions where resources are limited.
+ 
+Hence, the RPi’s recruitment rate holds huge future promises where more computational experimentations are expected to be performed with it. Today, users are increasingly settling for low-cost devices which sufficiently serve their needs, and the RPi is at the forefront of this trend.
+
+## Resources
+
+https://www.zdnet.com/article/why-raspberry-pi-is-the-future-of-computing-devices/
+
+https://thenextweb.com/dd/2019/02/07/raspberry-pis-eben-upton-opens-up-about-the-future-of-retail/
+
+https://computer.howstuffworks.com/raspberry-pi7.htm
