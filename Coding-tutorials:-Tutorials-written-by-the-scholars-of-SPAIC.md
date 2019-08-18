@@ -1,1 +1,3 @@
 **Char RNN Names Classification** by [Nirupama Sing](https://github.com/nirupamait) - Check the slides [here](https://www.slideshare.net/NirupamaSingh8/char-rnn-names-classification)
+
+**What does it mean to train a Neural Network?** by [Mikaela Sanchez](https://github.com/mikaelasanchez) https://medium.com/@mikaelaysanchez/what-does-it-mean-to-train-a-neural-network-64065fbc7bb0 - Read the article [here](https://medium.com/@mikaelaysanchez/what-does-it-mean-to-train-a-neural-network-64065fbc7bb0)
