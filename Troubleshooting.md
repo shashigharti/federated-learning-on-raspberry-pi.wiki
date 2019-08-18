@@ -34,7 +34,7 @@ Note that this needs to be done every time your Raspberry Pi is restarted.
 * **Note:** You can also temporarily add this to your .bash_rc file.
 
 ### Compiling fails and throws a GCC error
-* **Cause:** You may be using latest Raspbian version (Buster) on a RPi3 or Rpi3+. Raspbian Buster comes with GCC8.x and Stretch with GCC6.x, GCC8.x will fail to build PyTorch for RPi3+ or older.
+* **Cause:** You may be using latest Raspbian version (Buster) on a RPi3 or RPi3+. Raspbian Buster comes with GCC8.x and Stretch with GCC6.x, GCC8.x will fail to build PyTorch for RPi3+ or older.
 * **Fix:** Downgrade to Raspbian Stretch. You can find [older Raspbian images here.](https://downloads.raspberrypi.org/raspbian/images/)
 
 ## Installing PySyft on Raspberry Pi or PC
@@ -73,7 +73,7 @@ Look for TIMEOUT_INTERVAL variable which has `9_999_999`. Remove a 9 and change 
 * **Cause:** This error occurred for me when I tried to run the start_websocket_servers.py script using sudo
 * **Fix:** The error disappeared when I did not use sudo.
 
-### Webbsocket connection error when opening or closing abruptly while running
+### Webbsocket connection throws an error while opening or closes abruptly while running
 * First, check if your RPi connections are running properly.
 * **Cause:** This problem will most likely be caused by having different PySyft versions on your devices.
 * **Fix:** Make sure to install latest version. You can just git pull from PySyft repo and restart build and install process (build and install time will be shorter). Note: latest version will only work with PyTorch 1.1.0.
