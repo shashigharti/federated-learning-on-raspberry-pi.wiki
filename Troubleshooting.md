@@ -67,6 +67,11 @@ Look for TIMEOUT_INTERVAL variable which has `9_999_999`. Remove a 9 and change 
 * **Cause:** This error occurred for me when I tried to run the start_websocket_servers.py script using sudo
 * **Fix:** The error disappeared when I did not use sudo.
 
+### Webbsocket connection error when opening or closing abruptly while running
+* First, check if your RPi connections are running properly.
+* **Cause:** This problem will most likely be caused by having different PySyft versions on your devices.
+* **Fix:** Make sure to install latest version. You can just git pull from PySyft repo and restart build and install process (build and install time will be shorter). Note: latest version will only work with PyTorch 1.1.0.
+* This will also fix a couple of bugs on tutorial files, worker conenction status will now be visible in RPis.
 
 
  
