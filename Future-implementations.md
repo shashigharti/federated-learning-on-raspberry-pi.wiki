@@ -5,9 +5,9 @@ In summary, the current implementation of this project splits the dataset random
 <img src="images/federated-learning.png" alt="Federated Learning">
 
 
-# An overview of the likely future of Federated Learning-Ayesha Manzur
+# An overview of the likely future of Federated Learning-Author Ayesha Manzur
 
-The advent of federated learning has resulted in a brand new area in artificial intelligence (AI) research. These days, consumer devices including mobile phones daily produce enormous amounts of data that carry the user’s personal information and preferences such as their most visited websites, their social media app use, and their most-watched video types. These data carrying valuable user information are used to improve and personalize the device to power the device experience based on the individual’s usage. What makes federated learning unique is its ability to mask raw data (hence reserving user’s privacy) while helping train a better model to enhance the service for the user.
+The advent of federated learning has resulted in a brand new area in artificial intelligence (AI) research. These days, consumer devices including mobile phones daily produce enormous amounts of data that carry the user’s personal information and preferences such as their most visited websites, their social media app use, and their most-watched video types. These data carrying valuable user information, are used to improve and personalize the device to power the device experience based on the individual’s usage. What makes federated learning unique is its ability to mask raw data (hence reserving user’s privacy) while helping train a better model to enhance the service for the user.
  
 Federated learning is reshaping how ML models are prepared. Google have recently debuted their first federated learning program that is predicted by Professor Mi Zhang (Professor of Electrical and Computer Engineering and Computer Science) give rise to several applications including next-word prediction, on-device ranking, and content suggestion. Subsequently, ML models can be trained in the absence of computer resources belonging to AI organizations and the user’s privacy will no longer be shared in return for enhanced services.
 
