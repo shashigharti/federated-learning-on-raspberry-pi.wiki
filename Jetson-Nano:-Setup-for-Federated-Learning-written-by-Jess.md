@@ -99,4 +99,4 @@ Suggested brand of DC barrel jack:
 
 "Advanced" option: [One user](https://devtalk.nvidia.com/default/topic/1048640/jetson-nano/power-supply-considerations-for-jetson-nano-developer-kit/) suggested that it's possible to power the Nano using 5V input pins available on the 40-pin header.  Specifically, if you "want an integrated solution for higher-voltage power sources, Auvidea's JN30 carrier board for Nano supports 12-48V DC input".
 
-_At this point, you are ready to replicate the [OpenMined tutorials](https://blog.openmined.org/federated-learning-of-a-rnn-on-raspberry-pis/) on the Jetson Nano!_
+**_At this point, you are ready to replicate the [OpenMined tutorials](https://blog.openmined.org/federated-learning-of-a-rnn-on-raspberry-pis/) on the Jetson Nano!_**
