@@ -8,8 +8,14 @@ You will probably be changed the hostname for worker once in raspberry pi and wo
 Here I will provide the solution to setup static IP address for both wireless and ethernet connections. 
 Sometimes you configure the setup for ethernet only, but if your wifi is open, raspberry pi may connect to wifi and cause identification problem: So follow simple steps provided below->
 
-Step 1: Type:  sudo nano /etc/dhcpcd.conf ,  if you need to open other text editor (eg: vim) 
-         try:  sudo vim /etc/dhcpcd.conf
+Step 1: Type: 
+
+           sudo nano /etc/dhcpcd.conf , 
+
+         if you need to open other text editor (eg: vim) 
+         try: 
+
+           sudo vim /etc/dhcpcd.conf
 
 Step 2: Alter these lines and leave the rest: 
 
