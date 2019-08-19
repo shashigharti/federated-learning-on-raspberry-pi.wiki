@@ -1,3 +1,8 @@
+### **The Complete Beginners Guide to Federated Learning With LSTM With Pytorch**
+**Author:** Ivoline Ngong (@Ivy)
+- Medium article: Click [here](https://medium.com/@ivolinengong/c1c26ca22d96) to read.
+
+***
 ### **Federated Learning On Raspberry Pi**
 **Author:** Ayesha Manzur (@Ayesha Manzur )
 - Medium article: Click [here](https://medium.com/@ayeshamanzur123/federated-learning-on-raspberry-pi-8c470cfe7cd3) to read.
